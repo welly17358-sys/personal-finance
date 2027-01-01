@@ -1,37 +1,37 @@
 {
-  "fetched_at": "2027-01-01T00:47:11.866647+08:00",
+  "fetched_at": "2027-01-02T00:56:08.129290+08:00",
   "source": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL",
   "quotes": {
     "0050": {
-      "close": 91.5,
+      "close": 90.9,
       "name": "元大台灣50"
     },
     "0052": {
-      "close": 53.45,
+      "close": 53.05,
       "name": "富邦科技"
     },
     "0056": {
-      "close": 45.76,
+      "close": 45.46,
       "name": "元大高股息"
     },
     "00830": {
-      "close": 71.25,
+      "close": 69.55,
       "name": "國泰費城半導體"
     },
     "00881": {
-      "close": 38.33,
+      "close": 38.35,
       "name": "國泰台灣科技龍頭"
     },
     "00919": {
-      "close": 26.37,
+      "close": 26.2,
       "name": "群益台灣精選高息"
     },
     "00923": {
-      "close": 32.91,
+      "close": 32.71,
       "name": "群益台ESG低碳50"
     },
     "00929": {
-      "close": 23.35,
+      "close": 23.41,
       "name": "復華台灣科技優息"
     }
   }
